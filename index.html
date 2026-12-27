@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#111a32">
+  <meta name="description" content="Ludo Game — classic four-colour board game.">
+  <title>Ludo Game</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="header">
+    <div class="brand">
+      <img src="logo.svg" alt="" class="logo">
+      <div><p class="kicker">CLASSIC BOARD GAME</p><h1>LUDO <span>GAME</span></h1></div>
+    </div>
+    <button class="sound" id="soundBtn" aria-label="Toggle sound">🔊</button>
+  </header>
+
+  <section class="screen panel" id="setupScreen">
+    <div class="intro-icon">🎲</div>
+    <p class="kicker">PLAY WITH FAMILY & FRIENDS</p>
+    <h2>Choose players</h2>
+    <p class="muted">2 to 4 players · One device · Pass and play</p>
+    <div class="choices" role="group" aria-label="Number of players">
+      <button class="choice selected" data-count="2">2 Players</button>
+      <button class="choice" data-count="3">3 Players</button>
+      <button class="choice" data-count="4">4 Players</button>
+    </div>
+    <button class="main-btn" id="startBtn">START GAME <span>➜</span></button>
+    <p class="tiny">Classic Ludo rules · No betting or real-money play</p>
+  </section>
+
+  <section class="game hidden" id="gameScreen">
+    <div class="status panel">
+      <div><p class="kicker">PLAYER TURN</p><strong id="turnName">RED PLAYER</strong><p class="tiny" id="turnSub">Roll the dice</p></div>
+      <div class="dice-area"><button id="diceBtn" class="dice" aria-label="Roll dice">⚄</button><span id="diceText">ROLL</span></div>
+    </div>
+    <div class="board-wrap"><div id="board" class="board" aria-label="Ludo board"></div></div>
+    <div class="notice panel" id="notice" aria-live="polite">Roll the dice to start.</div>
+    <div class="score-grid" id="scoreGrid"></div>
+    <div class="bottom-actions">
+      <button id="rulesBtn" class="minor-btn">📖 Rules</button>
+      <button id="restartBtn" class="minor-btn">↻ New Game</button>
+    </div>
+  </section>
+  <footer> LUDO GAME · PLAY FAIR · HAVE FUN </footer>
+</main>
+
+<dialog id="rulesDialog">
+  <div class="dialog-head"><h2>How to play</h2><button id="closeRules" aria-label="Close">✕</button></div>
+  <ol>
+    <li>Each player has four tokens. All tokens start in their coloured yard.</li>
+    <li>You need a <b>6</b> to bring a token onto its starting square.</li>
+    <li>Tap one of the highlighted tokens to move it the number shown on the dice.</li>
+    <li>Move around the board, then enter your own coloured home lane.</li>
+    <li>You must roll the exact number to reach the final home space.</li>
+    <li>Landing on an opponent on a non-safe square sends that token back to its yard.</li>
+    <li>Rolling a 6 or capturing a token earns another turn. First player to bring all four tokens home wins.</li>
+  </ol>
+  <p class="tiny">This version uses the common classic Ludo rules. Some regional rule sets differ.</p>
+  <button class="main-btn" id="okRules">GOT IT</button>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>

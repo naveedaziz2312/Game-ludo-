@@ -1,0 +1,17 @@
+{
+  "name": "Ludo Game",
+  "short_name": "Ludo Game",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10182f",
+  "theme_color": "#10182f",
+  "description": "Classic local multiplayer Ludo game",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
